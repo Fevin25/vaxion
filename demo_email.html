@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Reset - Vaxion</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8fafc;
+        }
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .logo {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #10b981, #059669);
+            border-radius: 12px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .logo::before {
+            content: "🛡️";
+            font-size: 24px;
+        }
+        h1 {
+            color: #1f2937;
+            margin: 0;
+            font-size: 24px;
+        }
+        .subtitle {
+            color: #6b7280;
+            margin: 10px 0 0 0;
+            font-size: 16px;
+        }
+        .content {
+            margin: 30px 0;
+        }
+        .reset-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            margin: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(59, 130, 246, 0.3);
+        }
+        .reset-button:hover {
+            background: linear-gradient(135deg, #1d4ed8, #1e40af);
+        }
+        .info-box {
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .warning-box {
+            background: #fef3c7;
+            border: 1px solid #fbbf24;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            color: #6b7280;
+            font-size: 14px;
+        }
+        .link-text {
+            word-break: break-all;
+            background: #f3f4f6;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 12px;
+            margin: 10px 0;
+        }
+        .demo-banner {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-banner">
+        <h2>🎯 DEMO: Vaxion Password Reset Email</h2>
+        <p>This is the actual email that would be sent to users</p>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <div class="logo"></div>
+            <h1>Password Reset Request</h1>
+            <p class="subtitle">Vaxion Smart Healthcare System</p>
+        </div>
+        
+        <div class="content">
+            <p>Hello <strong>John Doe</strong>,</p>
+            
+            <p>We received a request to reset the password for your Vaxion account. If you made this request, click the button below to set a new password:</p>
+            
+            <div style="text-align: center;">
+                <a href="#" class="reset-button" onclick="alert('🎯 Demo: This would redirect to password reset page')">
+                    🔐 Reset My Password
+                </a>
+            </div>
+            
+            <div class="info-box">
+                <h3 style="margin-top: 0; color: #1e40af;">📋 What happens next?</h3>
+                <ol style="margin: 0; padding-left: 20px;">
+                    <li>Click the "Reset My Password" button above</li>
+                    <li>You'll be taken to a secure page to create your new password</li>
+                    <li>Enter your new password twice to confirm</li>
+                    <li>Login with your new password</li>
+                </ol>
+            </div>
+            
+            <div class="warning-box">
+                <h3 style="margin-top: 0; color: #d97706;">⚠️ Important Security Information</h3>
+                <ul style="margin: 0; padding-left: 20px;">
+                    <li><strong>This link expires in 24 hours</strong> for your security</li>
+                    <li>If you didn't request this reset, you can safely ignore this email</li>
+                    <li>Your current password will remain unchanged until you complete the reset</li>
+                    <li>Never share this email or link with anyone</li>
+                </ul>
+            </div>
+            
+            <p><strong>Can't click the button?</strong> Copy and paste this link into your browser:</p>
+            <div class="link-text">
+                https://vaxion.com/reset/ABC123/secure-token-here/
+            </div>
+            
+            <p>If you're having trouble, please contact our support team or try requesting a new password reset.</p>
+            
+            <p>Best regards,<br>
+            <strong>The Vaxion Team</strong><br>
+            Smart Healthcare Management</p>
+        </div>
+        
+        <div class="footer">
+            <p>🏥 This email was sent from Vaxion Healthcare Management System</p>
+            <p>📧 This is an automated message, please do not reply to this email</p>
+            <p>🔒 Your security and privacy are our top priority</p>
+        </div>
+    </div>
+    
+    <div style="margin-top: 30px; padding: 20px; background: #f0f9ff; border-radius: 8px; border: 1px solid #0ea5e9;">
+        <h3 style="color: #0369a1; margin-top: 0;">🎯 Presentation Notes for Ma'am:</h3>
+        <ul style="color: #0c4a6e;">
+            <li><strong>✅ Email System Works:</strong> Beautiful HTML emails are generated</li>
+            <li><strong>✅ Security Features:</strong> Math CAPTCHA, secure tokens, 24h expiration</li>
+            <li><strong>✅ Professional Design:</strong> Vaxion branding, responsive layout</li>
+            <li><strong>✅ Complete Functionality:</strong> Reset links, instructions, error handling</li>
+            <li><strong>📧 Production Ready:</strong> Just needs SMTP configuration for real emails</li>
+        </ul>
+    </div>
+</body>
+</html>

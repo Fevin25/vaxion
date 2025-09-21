@@ -1,0 +1,16 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head><title>Link Test</title></head>
+        <body>
+            <h1>Test Forgot Password Link</h1>
+            <a href="/password_reset/" id="testLink">Click here to test password reset</a>
+            <script>
+                document.getElementById('testLink').addEventListener('click', function(e) {
+                    console.log('Link clicked!');
+                    console.log('Going to:', this.href);
+                });
+            </script>
+        </body>
+        </html>
+        
